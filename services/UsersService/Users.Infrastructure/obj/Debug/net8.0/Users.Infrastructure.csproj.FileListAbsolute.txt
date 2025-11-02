@@ -1,0 +1,17 @@
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\bin\Debug\net8.0\Users.Infrastructure.deps.json
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\bin\Debug\net8.0\Users.Infrastructure.runtimeconfig.json
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\bin\Debug\net8.0\Users.Infrastructure.dll
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\bin\Debug\net8.0\Users.Infrastructure.pdb
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\bin\Debug\net8.0\Users.Domain.dll
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\bin\Debug\net8.0\Users.Domain.pdb
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\obj\Debug\net8.0\Users.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\obj\Debug\net8.0\Users.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\obj\Debug\net8.0\Users.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\obj\Debug\net8.0\Users.Infrastructure.AssemblyInfo.cs
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\obj\Debug\net8.0\Users.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\obj\Debug\net8.0\Users.In.B5616EE7.Up2Date
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\obj\Debug\net8.0\Users.Infrastructure.dll
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\obj\Debug\net8.0\refint\Users.Infrastructure.dll
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\obj\Debug\net8.0\Users.Infrastructure.pdb
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\obj\Debug\net8.0\Users.Infrastructure.genruntimeconfig.cache
+C:\Users\lenovo\Desktop\LibrarySystem\LibrarySystem\services\UsersService\Users.Infrastructure\obj\Debug\net8.0\ref\Users.Infrastructure.dll

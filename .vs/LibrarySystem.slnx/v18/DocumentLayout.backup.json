@@ -1,0 +1,892 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B199340-AE5D-5127-896E-2042330FED0E}|services\\UsersService\\Users.Api\\Users.Api.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B199340-AE5D-5127-896E-2042330FED0E}|services\\UsersService\\Users.Api\\Users.Api.csproj|solutionrelative:services\\usersservice\\users.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B84F7A11-4C10-2950-69F0-FB4A9983B45B}|services\\LibraryService\\Library.Api\\Library.Api.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B84F7A11-4C10-2950-69F0-FB4A9983B45B}|services\\LibraryService\\Library.Api\\Library.Api.csproj|solutionrelative:services\\libraryservice\\library.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B84F7A11-4C10-2950-69F0-FB4A9983B45B}|services\\LibraryService\\Library.Api\\Library.Api.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.api\\controllers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B84F7A11-4C10-2950-69F0-FB4A9983B45B}|services\\LibraryService\\Library.Api\\Library.Api.csproj|solutionrelative:services\\libraryservice\\library.api\\controllers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B84F7A11-4C10-2950-69F0-FB4A9983B45B}|services\\LibraryService\\Library.Api\\Library.Api.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.api\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B84F7A11-4C10-2950-69F0-FB4A9983B45B}|services\\LibraryService\\Library.Api\\Library.Api.csproj|solutionrelative:services\\libraryservice\\library.api\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|solutionrelative:services\\usersservice\\users.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B199340-AE5D-5127-896E-2042330FED0E}|services\\UsersService\\Users.Api\\Users.Api.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B199340-AE5D-5127-896E-2042330FED0E}|services\\UsersService\\Users.Api\\Users.Api.csproj|solutionrelative:services\\usersservice\\users.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B84F7A11-4C10-2950-69F0-FB4A9983B45B}|services\\LibraryService\\Library.Api\\Library.Api.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B84F7A11-4C10-2950-69F0-FB4A9983B45B}|services\\LibraryService\\Library.Api\\Library.Api.csproj|solutionrelative:services\\libraryservice\\library.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B199340-AE5D-5127-896E-2042330FED0E}|services\\UsersService\\Users.Api\\Users.Api.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B199340-AE5D-5127-896E-2042330FED0E}|services\\UsersService\\Users.Api\\Users.Api.csproj|solutionrelative:services\\usersservice\\users.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B84F7A11-4C10-2950-69F0-FB4A9983B45B}|services\\LibraryService\\Library.Api\\Library.Api.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B84F7A11-4C10-2950-69F0-FB4A9983B45B}|services\\LibraryService\\Library.Api\\Library.Api.csproj|solutionrelative:services\\libraryservice\\library.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B199340-AE5D-5127-896E-2042330FED0E}|services\\UsersService\\Users.Api\\Users.Api.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B199340-AE5D-5127-896E-2042330FED0E}|services\\UsersService\\Users.Api\\Users.Api.csproj|solutionrelative:services\\usersservice\\users.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F71A98-D764-DF7D-2C6F-E78FB20558C3}|services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.infrastructure\\repositories\\loanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F71A98-D764-DF7D-2C6F-E78FB20558C3}|services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj|solutionrelative:services\\libraryservice\\library.infrastructure\\repositories\\loanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F71A98-D764-DF7D-2C6F-E78FB20558C3}|services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.infrastructure\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F71A98-D764-DF7D-2C6F-E78FB20558C3}|services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj|solutionrelative:services\\libraryservice\\library.infrastructure\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F71A98-D764-DF7D-2C6F-E78FB20558C3}|services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.infrastructure\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F71A98-D764-DF7D-2C6F-E78FB20558C3}|services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj|solutionrelative:services\\libraryservice\\library.infrastructure\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F71A98-D764-DF7D-2C6F-E78FB20558C3}|services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.infrastructure\\library.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{72F71A98-D764-DF7D-2C6F-E78FB20558C3}|services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj|solutionrelative:services\\libraryservice\\library.infrastructure\\library.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B199340-AE5D-5127-896E-2042330FED0E}|services\\UsersService\\Users.Api\\Users.Api.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.api\\users.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6B199340-AE5D-5127-896E-2042330FED0E}|services\\UsersService\\Users.Api\\Users.Api.csproj|solutionrelative:services\\usersservice\\users.api\\users.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A94371B4-B8DA-A027-95ED-FC2EF33D82E4}|services\\UsersService\\Users.Infrastructure\\Users.Infrastructure.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.infrastructure\\users.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A94371B4-B8DA-A027-95ED-FC2EF33D82E4}|services\\UsersService\\Users.Infrastructure\\Users.Infrastructure.csproj|solutionrelative:services\\usersservice\\users.infrastructure\\users.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B199340-AE5D-5127-896E-2042330FED0E}|services\\UsersService\\Users.Api\\Users.Api.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.api\\users.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{6B199340-AE5D-5127-896E-2042330FED0E}|services\\UsersService\\Users.Api\\Users.Api.csproj|solutionrelative:services\\usersservice\\users.api\\users.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\dtos\\bookresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\dtos\\bookresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\mapping\\bookmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\mapping\\bookmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\mapping\\loanmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\mapping\\loanmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\dtos\\loanresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\dtos\\loanresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\dtos\\returnbookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\dtos\\returnbookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\dtos\\borrowbookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\dtos\\borrowbookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\applicationassemblymarker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\applicationassemblymarker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\library.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\library.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F71A98-D764-DF7D-2C6F-E78FB20558C3}|services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.infrastructure\\clients\\usersclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F71A98-D764-DF7D-2C6F-E78FB20558C3}|services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj|solutionrelative:services\\libraryservice\\library.infrastructure\\clients\\usersclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\dtos\\addbookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\dtos\\addbookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\dtos\\userinforesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\dtos\\userinforesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.application\\interfaces\\iusersclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4F6BBF-F0FD-4074-A930-08A0B37A4F37}|services\\LibraryService\\Library.Application\\Library.Application.csproj|solutionrelative:services\\libraryservice\\library.application\\interfaces\\iusersclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E491FAB6-1912-44E7-92C9-145F29AE846E}|services\\LibraryService\\Library.Domain\\Library.Domain.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.domain\\library.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E491FAB6-1912-44E7-92C9-145F29AE846E}|services\\LibraryService\\Library.Domain\\Library.Domain.csproj|solutionrelative:services\\libraryservice\\library.domain\\library.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B84F7A11-4C10-2950-69F0-FB4A9983B45B}|services\\LibraryService\\Library.Api\\Library.Api.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.api\\library.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B84F7A11-4C10-2950-69F0-FB4A9983B45B}|services\\LibraryService\\Library.Api\\Library.Api.csproj|solutionrelative:services\\libraryservice\\library.api\\library.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A94371B4-B8DA-A027-95ED-FC2EF33D82E4}|services\\UsersService\\Users.Infrastructure\\Users.Infrastructure.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A94371B4-B8DA-A027-95ED-FC2EF33D82E4}|services\\UsersService\\Users.Infrastructure\\Users.Infrastructure.csproj|solutionrelative:services\\usersservice\\users.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA09089-E1AA-439C-A913-006A2940E6CE}|services\\UsersService\\Users.Domain\\Users.Domain.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDA09089-E1AA-439C-A913-006A2940E6CE}|services\\UsersService\\Users.Domain\\Users.Domain.csproj|solutionrelative:services\\usersservice\\users.domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E491FAB6-1912-44E7-92C9-145F29AE846E}|services\\LibraryService\\Library.Domain\\Library.Domain.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.domain\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E491FAB6-1912-44E7-92C9-145F29AE846E}|services\\LibraryService\\Library.Domain\\Library.Domain.csproj|solutionrelative:services\\libraryservice\\library.domain\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E491FAB6-1912-44E7-92C9-145F29AE846E}|services\\LibraryService\\Library.Domain\\Library.Domain.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.domain\\interfaces\\iloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E491FAB6-1912-44E7-92C9-145F29AE846E}|services\\LibraryService\\Library.Domain\\Library.Domain.csproj|solutionrelative:services\\libraryservice\\library.domain\\interfaces\\iloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E491FAB6-1912-44E7-92C9-145F29AE846E}|services\\LibraryService\\Library.Domain\\Library.Domain.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.domain\\interfaces\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E491FAB6-1912-44E7-92C9-145F29AE846E}|services\\LibraryService\\Library.Domain\\Library.Domain.csproj|solutionrelative:services\\libraryservice\\library.domain\\interfaces\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E491FAB6-1912-44E7-92C9-145F29AE846E}|services\\LibraryService\\Library.Domain\\Library.Domain.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.domain\\entities\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E491FAB6-1912-44E7-92C9-145F29AE846E}|services\\LibraryService\\Library.Domain\\Library.Domain.csproj|solutionrelative:services\\libraryservice\\library.domain\\entities\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E491FAB6-1912-44E7-92C9-145F29AE846E}|services\\LibraryService\\Library.Domain\\Library.Domain.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\libraryservice\\library.domain\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E491FAB6-1912-44E7-92C9-145F29AE846E}|services\\LibraryService\\Library.Domain\\Library.Domain.csproj|solutionrelative:services\\libraryservice\\library.domain\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A94371B4-B8DA-A027-95ED-FC2EF33D82E4}|services\\UsersService\\Users.Infrastructure\\Users.Infrastructure.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.infrastructure\\authentication\\jwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A94371B4-B8DA-A027-95ED-FC2EF33D82E4}|services\\UsersService\\Users.Infrastructure\\Users.Infrastructure.csproj|solutionrelative:services\\usersservice\\users.infrastructure\\authentication\\jwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA09089-E1AA-439C-A913-006A2940E6CE}|services\\UsersService\\Users.Domain\\Users.Domain.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.domain\\interfaces\\ijwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDA09089-E1AA-439C-A913-006A2940E6CE}|services\\UsersService\\Users.Domain\\Users.Domain.csproj|solutionrelative:services\\usersservice\\users.domain\\interfaces\\ijwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.application\\dtos\\meresponce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|solutionrelative:services\\usersservice\\users.application\\dtos\\meresponce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.application\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|solutionrelative:services\\usersservice\\users.application\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.application\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|solutionrelative:services\\usersservice\\users.application\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.application\\applicationassemblymarker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|solutionrelative:services\\usersservice\\users.application\\applicationassemblymarker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.application\\users.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|solutionrelative:services\\usersservice\\users.application\\users.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA09089-E1AA-439C-A913-006A2940E6CE}|services\\UsersService\\Users.Domain\\Users.Domain.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.domain\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDA09089-E1AA-439C-A913-006A2940E6CE}|services\\UsersService\\Users.Domain\\Users.Domain.csproj|solutionrelative:services\\usersservice\\users.domain\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA09089-E1AA-439C-A913-006A2940E6CE}|services\\UsersService\\Users.Domain\\Users.Domain.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.domain\\users.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CDA09089-E1AA-439C-A913-006A2940E6CE}|services\\UsersService\\Users.Domain\\Users.Domain.csproj|solutionrelative:services\\usersservice\\users.domain\\users.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.application\\dtos\\authresponce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|solutionrelative:services\\usersservice\\users.application\\dtos\\authresponce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A94371B4-B8DA-A027-95ED-FC2EF33D82E4}|services\\UsersService\\Users.Infrastructure\\Users.Infrastructure.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.infrastructure\\appuserdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A94371B4-B8DA-A027-95ED-FC2EF33D82E4}|services\\UsersService\\Users.Infrastructure\\Users.Infrastructure.csproj|solutionrelative:services\\usersservice\\users.infrastructure\\appuserdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.application\\mapping\\usermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{438AB3E3-50DD-466E-B788-6D96BF6E643A}|services\\UsersService\\Users.Application\\Users.Application.csproj|solutionrelative:services\\usersservice\\users.application\\mapping\\usermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA09089-E1AA-439C-A913-006A2940E6CE}|services\\UsersService\\Users.Domain\\Users.Domain.csproj|c:\\users\\lenovo\\desktop\\librarysystem\\librarysystem\\services\\usersservice\\users.domain\\entitites\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDA09089-E1AA-439C-A913-006A2940E6CE}|services\\UsersService\\Users.Domain\\Users.Domain.csproj|solutionrelative:services\\usersservice\\users.domain\\entitites\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\10.0.100-rc.2.25502.107\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Api\\appsettings.json",
+              "RelativeToolTip": "services\\LibraryService\\Library.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-31T22:46:20.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:43:53.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAwwEgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T11:52:29.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Api\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Api\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Api\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Api\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:48:13.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoansController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Api\\Controllers\\LoansController.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Api\\Controllers\\LoansController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Api\\Controllers\\LoansController.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Api\\Controllers\\LoansController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:48:53.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Api\\Program.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Api\\Program.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Api\\Program.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAgwGAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:47:00.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Api\\Program.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Api\\Program.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Api\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:42:27.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "services\\LibraryService\\Library.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-01T15:00:36.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "services\\UsersService\\Users.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-02T09:49:48.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoanRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Infrastructure\\Repositories\\LoanRepository.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Infrastructure\\Repositories\\LoanRepository.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Infrastructure\\Repositories\\LoanRepository.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Infrastructure\\Repositories\\LoanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:29:43.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Infrastructure\\Repositories\\BookRepository.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Infrastructure\\Repositories\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Infrastructure\\Repositories\\BookRepository.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Infrastructure\\Repositories\\BookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:29:14.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LibraryDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Infrastructure\\LibraryDbContext.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Infrastructure\\LibraryDbContext.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Infrastructure\\LibraryDbContext.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Infrastructure\\LibraryDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T13:56:34.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Api\\appsettings.json",
+              "RelativeToolTip": "services\\UsersService\\Users.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-31T22:41:29.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Library.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj",
+              "RelativeToolTip": "services\\LibraryService\\Library.Infrastructure\\Library.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-31T21:53:20.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Users.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Api\\Users.Api.csproj",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Api\\Users.Api.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Api\\Users.Api.csproj",
+              "RelativeToolTip": "services\\UsersService\\Users.Api\\Users.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-31T21:51:14.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Users.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Infrastructure\\Users.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Infrastructure\\Users.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Infrastructure\\Users.Infrastructure.csproj",
+              "RelativeToolTip": "services\\UsersService\\Users.Infrastructure\\Users.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-31T21:52:12.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Users.Api.http",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Api\\Users.Api.http",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Api\\Users.Api.http",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Api\\Users.Api.http",
+              "RelativeToolTip": "services\\UsersService\\Users.Api\\Users.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-01T15:08:32.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookResponse.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\DTOs\\BookResponse.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\DTOs\\BookResponse.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\DTOs\\BookResponse.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\DTOs\\BookResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:41:53.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoanService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\Services\\LoanService.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\Services\\LoanService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\Services\\LoanService.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\Services\\LoanService.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAgwIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:39:13.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\Services\\BookService.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\Services\\BookService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:30:43.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BookMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\Mapping\\BookMappingProfile.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\Mapping\\BookMappingProfile.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\Mapping\\BookMappingProfile.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\Mapping\\BookMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:41:15.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoanMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\Mapping\\LoanMappingProfile.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\Mapping\\LoanMappingProfile.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\Mapping\\LoanMappingProfile.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\Mapping\\LoanMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:48:27.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoanResponse.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\DTOs\\LoanResponse.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\DTOs\\LoanResponse.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\DTOs\\LoanResponse.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\DTOs\\LoanResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:47:03.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReturnBookRequest.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\DTOs\\ReturnBookRequest.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\DTOs\\ReturnBookRequest.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\DTOs\\ReturnBookRequest.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\DTOs\\ReturnBookRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:46:04.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BorrowBookRequest.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\DTOs\\BorrowBookRequest.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\DTOs\\BorrowBookRequest.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\DTOs\\BorrowBookRequest.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\DTOs\\BorrowBookRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:45:38.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ApplicationAssemblyMarker.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\ApplicationAssemblyMarker.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\ApplicationAssemblyMarker.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\ApplicationAssemblyMarker.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\ApplicationAssemblyMarker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:40:31.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UsersClient.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Infrastructure\\Clients\\UsersClient.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Infrastructure\\Clients\\UsersClient.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Infrastructure\\Clients\\UsersClient.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Infrastructure\\Clients\\UsersClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:17:44.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AddBookRequest.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\DTOs\\AddBookRequest.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\DTOs\\AddBookRequest.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\DTOs\\AddBookRequest.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\DTOs\\AddBookRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:32:02.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Library.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\Library.Application.csproj",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\Library.Application.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\Library.Application.csproj",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\Library.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-01T13:48:07.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserInfoResponse.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\DTOs\\UserInfoResponse.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\DTOs\\UserInfoResponse.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\DTOs\\UserInfoResponse.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\DTOs\\UserInfoResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:15:34.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IUsersClient.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\Interfaces\\IUsersClient.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Application\\Interfaces\\IUsersClient.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Application\\Interfaces\\IUsersClient.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Application\\Interfaces\\IUsersClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:16:34.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Library.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Domain\\Library.Domain.csproj",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Domain\\Library.Domain.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Domain\\Library.Domain.csproj",
+              "RelativeToolTip": "services\\LibraryService\\Library.Domain\\Library.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-01T13:51:02.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Library.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Api\\Library.Api.csproj",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Api\\Library.Api.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Api\\Library.Api.csproj",
+              "RelativeToolTip": "services\\LibraryService\\Library.Api\\Library.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-31T21:52:38.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T12:16:56.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Domain\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Domain\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T12:02:32.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Domain\\Common\\Result.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Domain\\Common\\Result.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Domain\\Common\\Result.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Domain\\Common\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T13:55:43.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ILoanRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Domain\\Interfaces\\ILoanRepository.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Domain\\Interfaces\\ILoanRepository.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Domain\\Interfaces\\ILoanRepository.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Domain\\Interfaces\\ILoanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T13:54:40.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Domain\\Interfaces\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Domain\\Interfaces\\IBookRepository.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Domain\\Interfaces\\IBookRepository.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Domain\\Interfaces\\IBookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T13:53:54.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Domain\\Entities\\Loan.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Domain\\Entities\\Loan.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Domain\\Entities\\Loan.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Domain\\Entities\\Loan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T13:52:11.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Domain\\Entities\\Book.cs",
+              "RelativeDocumentMoniker": "services\\LibraryService\\Library.Domain\\Entities\\Book.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\LibraryService\\Library.Domain\\Entities\\Book.cs",
+              "RelativeToolTip": "services\\LibraryService\\Library.Domain\\Entities\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T13:51:33.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "JwtProvider.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Infrastructure\\Authentication\\JwtProvider.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Infrastructure\\Authentication\\JwtProvider.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Infrastructure\\Authentication\\JwtProvider.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Infrastructure\\Authentication\\JwtProvider.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T13:34:31.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IJwtProvider.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Domain\\Interfaces\\IJwtProvider.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Domain\\Interfaces\\IJwtProvider.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Domain\\Interfaces\\IJwtProvider.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Domain\\Interfaces\\IJwtProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T13:32:37.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\DTOs\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Application\\DTOs\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\DTOs\\RegisterRequest.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Application\\DTOs\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T12:06:05.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ApplicationAssemblyMarker.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\ApplicationAssemblyMarker.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Application\\ApplicationAssemblyMarker.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\ApplicationAssemblyMarker.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Application\\ApplicationAssemblyMarker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T11:01:05.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Users.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\Users.Application.csproj",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Application\\Users.Application.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\Users.Application.csproj",
+              "RelativeToolTip": "services\\UsersService\\Users.Application\\Users.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAtwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-01T11:04:11.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Application\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Application\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T12:08:03.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MeResponce.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\DTOs\\MeResponce.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Application\\DTOs\\MeResponce.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\DTOs\\MeResponce.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Application\\DTOs\\MeResponce.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T12:09:28.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Domain\\Common\\Result.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Domain\\Common\\Result.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Domain\\Common\\Result.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Domain\\Common\\Result.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T13:19:36.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Users.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Domain\\Users.Domain.csproj",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Domain\\Users.Domain.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Domain\\Users.Domain.csproj",
+              "RelativeToolTip": "services\\UsersService\\Users.Domain\\Users.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-01T11:40:54.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AuthResponce.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\DTOs\\AuthResponce.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Application\\DTOs\\AuthResponce.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\DTOs\\AuthResponce.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Application\\DTOs\\AuthResponce.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T12:10:00.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AppUserDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Infrastructure\\AppUserDbContext.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Infrastructure\\AppUserDbContext.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Infrastructure\\AppUserDbContext.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Infrastructure\\AppUserDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:03:23.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "UserMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\Mapping\\UserMappingProfile.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Application\\Mapping\\UserMappingProfile.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Application\\Mapping\\UserMappingProfile.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Application\\Mapping\\UserMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T11:02:36.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Domain\\Entitites\\User.cs",
+              "RelativeDocumentMoniker": "services\\UsersService\\Users.Domain\\Entitites\\User.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\LibrarySystem\\LibrarySystem\\services\\UsersService\\Users.Domain\\Entitites\\User.cs",
+              "RelativeToolTip": "services\\UsersService\\Users.Domain\\Entitites\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T11:18:33.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\10.0.100-rc.2.25502.107\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.100-rc.2.25502.107\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\10.0.100-rc.2.25502.107\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.100-rc.2.25502.107\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "ViewState": "AgIAACoAAAAAAAAAAAAtwDUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-01T11:47:57.659Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

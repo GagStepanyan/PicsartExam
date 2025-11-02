@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/services/" />
+  <Folder Name="/services/LibraryService/">
+    <Project Path="services/LibraryService/Library.Api/Library.Api.csproj" />
+    <Project Path="services/LibraryService/Library.Application/Library.Application.csproj" Id="3e4f6bbf-f0fd-4074-a930-08a0b37a4f37" />
+    <Project Path="services/LibraryService/Library.Domain/Library.Domain.csproj" Id="e491fab6-1912-44e7-92c9-145f29ae846e" />
+    <Project Path="services/LibraryService/Library.Infrastructure/Library.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/services/UsersService/">
+    <Project Path="services/UsersService/Users.Api/Users.Api.csproj" />
+    <Project Path="services/UsersService/Users.Application/Users.Application.csproj" Id="438ab3e3-50dd-466e-b788-6d96bf6e643a" />
+    <Project Path="services/UsersService/Users.Domain/Users.Domain.csproj" Id="cda09089-e1aa-439c-a913-006a2940e6ce" />
+    <Project Path="services/UsersService/Users.Infrastructure/Users.Infrastructure.csproj" />
+  </Folder>
+</Solution>
